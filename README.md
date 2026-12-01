@@ -6,15 +6,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0051-n-queens) |
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0051-n-queens) |
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0051-n-queens) |
+## Hash Table
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
+## Matrix
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
