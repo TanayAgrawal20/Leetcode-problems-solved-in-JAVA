@@ -7,11 +7,15 @@ class Solution {
             Arrays.fill(board[i], '.');
         }
 
-        solve(0, n, board, ans);
+        int leftRow[] = new int[n];
+        int lowerDiagonal[] = new int[2 * n - 1];
+        int upperDiagonal[] = new int[2 * n - 1];
+
+        solve(0, n, board, ans, leftRow, lowerDiagonal, upperDiagonal);
         return ans;
     }
 
-    private void solve(int col, int n, char [][] board, List<List<String>> ans){
+    private void solve(int col, int n, char [][] board, List<List<String>> ans, int[] leftRow, int[] lowerDiagonal, int[] upperDiagonal){
         if(col == n){
             List<String> temp = new ArrayList<>();
             for(int i = 0; i < n; i++){
@@ -22,49 +26,23 @@ class Solution {
         }
 
         for(int row = 0; row < n; row++){
-            if(isSafe(row, col, board, n)){
+            if(leftRow[row] == 0 && lowerDiagonal[row+col] == 0 && upperDiagonal[n-1 + col - row] == 0){
+
                 board[row][col] = 'Q';
-                solve(col + 1, n, board, ans);
+                leftRow[row] = 1;
+                lowerDiagonal[row+col] = 1;
+                upperDiagonal[n-1 + col - row] = 1;
+
+                solve(col+1, n, board, ans, leftRow, lowerDiagonal, upperDiagonal);
+
                 board[row][col] = '.';
+                leftRow[row] = 0;
+                lowerDiagonal[row+col] = 0;
+                upperDiagonal[n-1 + col - row] = 0;
             }
         }
     }
 
-    private boolean isSafe(int row, int col, char[][] board, int n){
-        //upper-left diagonal
-
-        int r = row;
-        int c = col;
-
-        while(r >= 0 && c >= 0){
-            if(board[r][c] == 'Q') return false;
-            r--;
-            c--;
-        }
-
-        //left-row
-
-        r = row;
-        c = col;
-        while(c >= 0){
-            if(board[r][c] == 'Q') return false;
-            c--;
-        }
-
-        //lower-left diagonal
-
-        r = row;
-        c = col;
-        
-        while(r < n && c >= 0){
-            if(board[r][c] == 'Q') return false;
-            r++;
-            c--;
-        }
-
-        return true;
-
-    }
 
 
 }
