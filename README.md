@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0509-fibonacci-number) |
+| [2652-sum-multiples](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2652-sum-multiples) |
 ## Recursion
 |  |
 | ------- |
