@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0051-n-queens) |
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0509-fibonacci-number) |
+| [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2652-sum-multiples) |
 ## Recursion
 |  |
