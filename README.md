@@ -30,7 +30,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 
 <div align="center">
   <a href="https://leetcode.com/u/agrawal2024/">
-    <img src="https://leetcard.jp/api/agrawal2024?theme=dark&font=Karla&ext=heatmap" alt="LeetCode Stats" />
+    <img src="https://leetcard.jacoblin.cool/agrawal2024?theme=dark&font=Karla&ext=heatmap" alt="LeetCode Stats" />
   </a>
 </div>
 
