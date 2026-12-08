@@ -100,6 +100,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0051-n-queens) |
+| [0063-unique-paths-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0063-unique-paths-ii) |
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -124,6 +125,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
+| [0063-unique-paths-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0063-unique-paths-ii) |
 ## Dancing Links
 |  |
 | ------- |
@@ -136,6 +138,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0062-unique-paths) |
+| [0063-unique-paths-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0063-unique-paths-ii) |
 | [0131-palindrome-partitioning](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
