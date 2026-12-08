@@ -135,6 +135,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0062-unique-paths) |
 | [0131-palindrome-partitioning](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
@@ -142,6 +143,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0062-unique-paths) |
 | [0509-fibonacci-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0509-fibonacci-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2652-sum-multiples) |
@@ -153,6 +155,10 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0509-fibonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
 
 ---
