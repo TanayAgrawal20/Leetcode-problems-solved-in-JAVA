@@ -104,6 +104,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | [0120-triangle](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
+| [2295-replace-elements-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Backtracking
@@ -122,6 +123,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
+| [2295-replace-elements-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2295-replace-elements-in-an-array) |
 ## Matrix
 |  |
 | ------- |
@@ -164,6 +166,10 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0062-unique-paths) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
 
 ---
