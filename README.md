@@ -104,6 +104,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | [0120-triangle](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -152,6 +153,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | ------- |
 | [0062-unique-paths](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0062-unique-paths) |
 | [0509-fibonacci-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0509-fibonacci-number) |
+| [1822-sign-of-the-product-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2652-sum-multiples) |
 ## Recursion
