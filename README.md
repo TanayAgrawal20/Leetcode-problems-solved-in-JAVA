@@ -124,6 +124,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0037-sudoku-solver) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2295-replace-elements-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2295-replace-elements-in-an-array) |
 ## Matrix
 |  |
@@ -138,6 +139,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0131-palindrome-partitioning) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Dynamic Programming
 |  |
 | ------- |
