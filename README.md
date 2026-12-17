@@ -157,6 +157,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | [0509-fibonacci-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0509-fibonacci-number) |
 | [1486-xor-operation-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1486-xor-operation-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1822-sign-of-the-product-of-an-array) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2652-sum-multiples) |
 ## Recursion
