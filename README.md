@@ -105,6 +105,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | [0198-house-robber](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0213-house-robber-ii) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1822-sign-of-the-product-of-an-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2295-replace-elements-in-an-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -140,6 +141,7 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 | ------- |
 | [0131-palindrome-partitioning](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/0131-palindrome-partitioning) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -180,6 +182,10 @@ A growing collection of **LeetCode problems solved in Java**, built to sharpen p
 |  |
 | ------- |
 | [1486-xor-operation-in-an-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1486-xor-operation-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/TanayAgrawal20/Leetcode-problems-solved-in-JAVA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
 
 ---
